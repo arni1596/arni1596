@@ -12,6 +12,12 @@ Anime, digital art, and interior design shaped the way I composed Between Worlds
 
 [Public exhibit](https://arni1596.github.io/projects/between-worlds/) · The masthead uses the exhibit’s Milky Way panorama by [ESO/S. Brunier](https://www.eso.org/public/images/eso0932a/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), cropped for this layout. The full simulation is held for redistribution clearance.
 
+<a href="https://arni1596.github.io/projects/between-worlds/"><img src="assets/between-worlds-surface.jpg" width="1500" alt="Moonlight across a simulated ocean in Between Worlds"></a>
+
+| Passage | Universe |
+| :--- | :--- |
+| <a href="https://arni1596.github.io/projects/between-worlds/"><img src="assets/between-worlds-passage.jpg" width="455" alt="The Passage, with astronomical dust and stars"></a> | <a href="https://arni1596.github.io/projects/between-worlds/"><img src="assets/between-worlds-universe.jpg" width="455" alt="The Universe environment, showing a galaxy"></a> |
+
 ## Observation and systems
 
 | PARALLAX | Ishani OS |
@@ -37,15 +43,15 @@ I chose the business questions and the evidence each project should show. I used
 
 **[Revenue & Customer Intelligence](https://github.com/arni1596/revenue-customer-intelligence)**
 
-How much do duplicate-looking lines change reported sales? I reconstructed the Online Retail II analysis in PostgreSQL and Excel. Collapsing exact matches lowered net transaction value by £431,716.87. The report keeps both treatments visible and explains the source limits.
+How much do duplicate-looking lines change reported sales? I reconstructed the Online Retail II analysis in PostgreSQL and Excel. The scoped net value is £19.45 million. Collapsing exact matches lowered it by £431,716.87. The report keeps both treatments visible and explains the source limits.
 
 **[GTM Intelligence & Funnel Diagnostics](https://github.com/arni1596/gtm-intelligence-funnel-diagnostics)**
 
-Where would I look first when a team has less capacity than its queue needs? In the 25% capacity FIFO scenario, five sellers held 57.1% of the backlog. The replay uses synthetic leads and assumptions, with the scenarios and SLA rules available in SQL.
+Where would I look first when a team has less capacity than its queue needs? The replay uses 12,000 synthetic leads, not a Salesforce measurement. At 25% capacity, 1,195 leads stay open, and five sellers hold 57.1% of that backlog. The scenarios and SLA rules are in SQL.
 
 **[AI Quality & Operational Reliability](https://github.com/arni1596/ai-quality-operational-reliability)**
 
-What happens when policy misses are tracked across batches? Recall fell to 50% on a shifted batch of synthetic messages, triggering the rollout alert. The repository includes the labeled cases, error analysis, and regression tests.
+What happens when policy misses are tracked across batches? On synthetic messages, recall falls from 71.4% in holdout to 50% in monitoring. Both miss the 85% rollout gate. The repository includes the labeled cases, error analysis, and regression tests.
 
 ## Education and experience
 
