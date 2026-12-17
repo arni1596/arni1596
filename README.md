@@ -57,6 +57,6 @@ What happens when policy misses are tracked across batches? On synthetic message
 
 - **College of DuPage** · Associate in Arts studies. I also participated in [Argonne’s Intro to HPC bootcamp](https://intro-hpc-bootcamp.alcf.anl.gov/program/people/ishani-talukder).
 - **August 2026 · Salesforce** · Joined as a Business Analysis Intern.
-- **Spring 2027 · UIS** · Admitted to the University of Illinois Springfield’s B.S. in Management Information Systems program.
+- University of Illinois Springfield’s B.S. in Management Information Systems program
 
 **Credentials** · Certified ScrumMaster (Scrum Alliance), Microsoft Office Specialist in Excel (Associate) and Access (Expert), Google Project Management Career Certificate, and Salesforce Agentblazer Champion.
