@@ -1,4 +1,4 @@
-# Ishani Talukder
+# <img src="assets/studio-nameplate.jpg" width="100%" alt="Ishani Talukder">
 
 **Business analysis at Salesforce · Management information systems · Creative technology**
 
@@ -8,9 +8,9 @@ I’m drawn to the moment when something complicated starts to make sense. Somet
 
 ## Selected work
 
-<a href="https://arni1596.github.io/projects/bellhaven/"><img src="assets/gallery-bellhaven.jpg" width="49%" alt="Bellhaven — CRM data integrity: 25 approved sandbox operations, with preserve, reject and review decisions"></a> <a href="https://arni1596.github.io/projects/between-worlds/"><img src="assets/gallery-worlds.jpg" width="49%" alt="Between Worlds — interactive digital art, a moonlit simulated ocean beneath the stars"></a>
+<a href="https://arni1596.github.io/projects/bellhaven/"><img src="assets/studio-bellhaven.jpg" width="49%" alt="Bellhaven — CRM data integrity: 25 approved sandbox operations, with preserve, reject and review decisions"></a> <a href="https://arni1596.github.io/projects/between-worlds/"><img src="assets/studio-worlds.jpg" width="49%" alt="Between Worlds — interactive digital art, a moonlit simulated ocean beneath the stars"></a>
 
-<a href="https://arni1596.github.io/projects/parallax/"><img src="assets/gallery-parallax.jpg" width="49%" alt="PARALLAX — scientific visualization of M101, SPHEREx channel 102"></a> <a href="https://github.com/arni1596/operational-risk-intelligence"><img src="assets/gallery-risk.jpg" width="49%" alt="Risk and Readiness — separate urgency and readiness rules lead to an explainable decision"></a>
+<a href="https://arni1596.github.io/projects/parallax/"><img src="assets/studio-parallax.jpg" width="49%" alt="PARALLAX — scientific visualization of M101, SPHEREx channel 102"></a> <a href="https://github.com/arni1596/operational-risk-intelligence"><img src="assets/studio-risk.jpg" width="49%" alt="Risk and Readiness — separate urgency and readiness rules lead to an explainable decision"></a>
 
 **[Bellhaven](https://arni1596.github.io/projects/bellhaven/)** · Reconciling conflicting ownership records without overwriting financial history. [Source and incident record](https://github.com/arni1596/bellhaven-crm-reconciliation)
 
