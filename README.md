@@ -6,6 +6,18 @@ I got interested in engineering through Project Lead The Way. I still like figur
 
 As a Business Analysis Intern at Salesforce, I help clarify requirements, investigate CRM data with SOQL and Excel, and support user acceptance testing. I work with business and engineering teams to follow up on issues and explore how AI can assist sales operations.
 
+## Business systems & decision intelligence
+
+I focus on requirements, CRM data integrity, user acceptance testing and explainable automation. These independent projects demonstrate the workflow from business rules to evidence, separate from my Salesforce employment.
+
+| Project | Evidence |
+| :--- | :--- |
+| [Bellhaven CRM reconciliation](https://arni1596.github.io/projects/bellhaven/) | 25 approved sandbox CRM operations; 127 accounts in later read-back; 24 in-memory tests; financial-integrity safeguards; documented incident and unresolved exception. [Repository](https://github.com/arni1596/bellhaven-crm-reconciliation) |
+| [Operational Risk & Readiness](https://github.com/arni1596/operational-risk-intelligence) | Synthetic signals, explainable prioritization, separate readiness controls, sensitivity analysis, deterministic decision traces and regression tests. |
+| [Policy-driven Calendar Orchestration](https://arni1596.github.io/projects/calendar/) | Mock calendar, explicit scheduling rules, conflict filtering, dry-run previews and traceable recommendations. [Python source](https://github.com/arni1596/agent-calendar-orchestration-poc) |
+
+Bellhaven's implementation was AI-assisted; my contribution was review, approval decisions, evidence validation and escalation of exceptions. The projects are simulations or independent demonstrations, not Salesforce production systems.
+
 ## Between Worlds
 
 Anime, digital art, and interior design shaped the way I composed Between Worlds. I built six browser environments, from a simulated ocean to a real-time mountain lake. The spectral wave lab exposes wind, wave period, foam, and resolution so the surface can be investigated while it runs.
