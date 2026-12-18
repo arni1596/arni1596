@@ -1,74 +1,53 @@
-# <img src="assets/portfolio-masthead.jpg" width="1500" alt="Ishani Talukder">
+# Ishani Talukder
 
-[Portfolio](https://arni1596.github.io/) · [LinkedIn](https://www.linkedin.com/in/ishani-talukder-3b555a207/)
+**Business analysis at Salesforce · Management information systems · Creative technology**
 
-I got interested in engineering through Project Lead The Way. I still like figuring out how a system works, whether I’m tracing a discrepancy in CRM records or tuning the light on a rendered ocean.
+I’m drawn to the moment when something complicated starts to make sense. Sometimes that means tracing a discrepancy in CRM records; sometimes it means figuring out how light moves across a simulated ocean.
 
-As a Business Analysis Intern at Salesforce, I help clarify requirements, investigate CRM data with SOQL and Excel, and support user acceptance testing. I work with business and engineering teams to follow up on issues and explore how AI can assist sales operations.
+[Portfolio ↗](https://arni1596.github.io/) &nbsp; · &nbsp; [LinkedIn ↗](https://www.linkedin.com/in/ishani-talukder-3b555a207/)
 
-## Business systems & decision intelligence
+## Selected work
 
-I focus on requirements, CRM data integrity, user acceptance testing and explainable automation. These independent projects demonstrate the workflow from business rules to evidence, separate from my Salesforce employment.
+<a href="https://arni1596.github.io/projects/bellhaven/"><img src="assets/gallery-bellhaven.jpg" width="49%" alt="Bellhaven — CRM data integrity: 25 approved sandbox operations, with preserve, reject and review decisions"></a> <a href="https://arni1596.github.io/projects/between-worlds/"><img src="assets/gallery-worlds.jpg" width="49%" alt="Between Worlds — interactive digital art, a moonlit simulated ocean beneath the stars"></a>
 
-| Project | Evidence |
-| :--- | :--- |
-| [Bellhaven CRM reconciliation](https://arni1596.github.io/projects/bellhaven/) | 25 approved sandbox CRM operations; 127 accounts in later read-back; 24 in-memory tests; financial-integrity safeguards; documented incident and unresolved exception. [Repository](https://github.com/arni1596/bellhaven-crm-reconciliation) |
-| [Operational Risk & Readiness](https://github.com/arni1596/operational-risk-intelligence) | Synthetic signals, explainable prioritization, separate readiness controls, sensitivity analysis, deterministic decision traces and regression tests. |
-| [Policy-driven Calendar Orchestration](https://arni1596.github.io/projects/calendar/) | Mock calendar, explicit scheduling rules, conflict filtering, dry-run previews and traceable recommendations. [Python source](https://github.com/arni1596/agent-calendar-orchestration-poc) |
+<a href="https://arni1596.github.io/projects/parallax/"><img src="assets/gallery-parallax.jpg" width="49%" alt="PARALLAX — scientific visualization of M101, SPHEREx channel 102"></a> <a href="https://github.com/arni1596/operational-risk-intelligence"><img src="assets/gallery-risk.jpg" width="49%" alt="Risk and Readiness — separate urgency and readiness rules lead to an explainable decision"></a>
 
-Bellhaven's implementation was AI-assisted; my contribution was review, approval decisions, evidence validation and escalation of exceptions. The projects are simulations or independent demonstrations, not Salesforce production systems.
+**[Bellhaven](https://arni1596.github.io/projects/bellhaven/)** · Reconciling conflicting ownership records without overwriting financial history. [Source and incident record](https://github.com/arni1596/bellhaven-crm-reconciliation)
 
-## Between Worlds
+**[Between Worlds](https://arni1596.github.io/projects/between-worlds/)** · Six browser environments exploring the behavior of light, water and space. [Enter the exhibition](https://arni1596.github.io/exhibition/)
 
-Anime, digital art, and interior design shaped the way I composed Between Worlds. I built six browser environments, from a simulated ocean to a real-time mountain lake. The spectral wave lab exposes wind, wave period, foam, and resolution so the surface can be investigated while it runs.
+**[PARALLAX](https://arni1596.github.io/projects/parallax/)** · Scientific observation with safeguards against unsupported wavelength or alignment comparisons. [Validation tests](https://github.com/arni1596/DIBZ-PARALLAX-2026/blob/release/rc2-collaboration/tests/investigation.test.mjs)
 
-[Public exhibit](https://arni1596.github.io/projects/between-worlds/) · The masthead uses the exhibit’s Milky Way panorama by [ESO/S. Brunier](https://www.eso.org/public/images/eso0932a/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), cropped for this layout. The full simulation is held for redistribution clearance.
+**[Risk & Readiness](https://github.com/arni1596/operational-risk-intelligence)** · Synthetic operational signals, sensitivity analysis and deterministic decision traces.
 
-<a href="https://arni1596.github.io/projects/between-worlds/"><img src="assets/between-worlds-surface.jpg" width="1500" alt="Moonlight across a simulated ocean in Between Worlds"></a>
+## Other experiments
 
-| Passage | Universe |
-| :--- | :--- |
-| <a href="https://arni1596.github.io/projects/between-worlds/"><img src="assets/between-worlds-passage.jpg" width="455" alt="The Passage, with astronomical dust and stars"></a> | <a href="https://arni1596.github.io/projects/between-worlds/"><img src="assets/between-worlds-universe.jpg" width="455" alt="The Universe environment, showing a galaxy"></a> |
+[Agent Calendar](https://arni1596.github.io/projects/calendar/) — a Python scheduler that explains why a time is recommended.  
+[Ishani OS](https://arni1596.github.io/projects/ishani-os/) — a Flask and SQLite workspace for tasks, decisions and weekly reviews.
 
-## Observation and systems
+<details>
+<summary><strong>Technical notes, analytics and evidence</strong></summary>
 
-| PARALLAX | Ishani OS |
-| :--- | :--- |
-| <a href="https://arni1596.github.io/projects/parallax/"><img src="assets/parallax-plate.jpg" width="455" alt="PARALLAX observation plate showing the infrared spiral galaxy M101, SPHEREx channel 102"></a> | <a href="https://arni1596.github.io/projects/ishani-os/"><img src="assets/ishani-os-cover.jpg" width="455" alt="Ishani OS Command Center with sample tasks and a recoverable task workflow"></a> |
-| [Observation plate](https://arni1596.github.io/projects/parallax/) | [Case study](https://arni1596.github.io/projects/ishani-os/) |
+- **Bellhaven:** 25 approved sandbox CRM operations, 127 accounts in later read-back, and 24 automated in-memory tests are distinct measures, not production Salesforce outcomes. Implementation was AI-assisted; my contributions include review, approval decisions, evidence validation and exception escalation.
+- **Between Worlds:** Anime, digital art and interior design shaped the compositions. I built browser environments and a spectral wave lab with wind, wave period, foam and resolution controls. Full simulation held for redistribution clearance. Artwork provenance and credits are documented in the [public exhibit](https://arni1596.github.io/projects/between-worlds/).
+- **PARALLAX:** I worked on scientific validation and release integration for Team DIBZ. The M101 image is channel 102, SPHEREx Team / NASA–IPAC IRSA. [Release attribution](https://github.com/arni1596/DIBZ-PARALLAX-2026/blob/release/rc2-collaboration/release/ATTRIBUTION.md).
+- **Agent Calendar:** Mock calendar, explicit scheduling rules, conflict filtering, dry-run previews and traceable recommendations. In a synthetic run, a 45-minute meeting with five hours of notice returned 2:30 PM Chicago time. Browser results matched all 18 reference decision traces. [Python rules](https://github.com/arni1596/agent-calendar-orchestration-poc/blob/main/src/orchestration/rules.py)
+- **Ishani OS:** Recoverable deletion, decision and task tracking; a separate Python CLI for Markdown project checkpoints. [Flask source](https://github.com/arni1596/ishani-os).
+- **[Revenue & Customer Intelligence](https://github.com/arni1596/revenue-customer-intelligence):** Online Retail II analysis in PostgreSQL and Excel. Scoped net value £19.45 million; collapsing exact matches lowered it by £431,716.87. Both treatments and limits are documented.
+- **[GTM Intelligence & Funnel Diagnostics](https://github.com/arni1596/gtm-intelligence-funnel-diagnostics):** 12,000 synthetic leads; at 25% capacity, 1,195 remained open, with five sellers holding 57.1% of the backlog.
+- **[AI Quality & Operational Reliability](https://github.com/arni1596/ai-quality-operational-reliability):** Synthetic holdout recall of 71.4% fell to 50% under monitoring; both missed the 85% rollout gate.
 
-**PARALLAX.** I worked on scientific validation and release integration for Team DIBZ. The viewer checks observation metadata and blocks comparisons when wavelength compatibility or alignment is unverified. [Validation tests](https://github.com/arni1596/DIBZ-PARALLAX-2026/blob/release/rc2-collaboration/tests/investigation.test.mjs) · M101, channel 102, SPHEREx Team / NASA–IPAC IRSA. [Release attribution](https://github.com/arni1596/DIBZ-PARALLAX-2026/blob/release/rc2-collaboration/release/ATTRIBUTION.md)
+These are independent projects, simulations or demonstrations, not Salesforce production systems. I used AI tools to help build, test and document analyses.
 
-**Ishani OS.** I built a Flask and SQLite app for tasks, decisions, weekly reviews, and recoverable deletions. I also built a separate Python CLI for Markdown project checkpoints and source tracking. [Flask source](https://github.com/arni1596/ishani-os)
+</details>
 
-### Agent Calendar Orchestration
+## About
 
-<a href="https://arni1596.github.io/projects/calendar/"><img src="assets/calendar-decision-cover.jpg" width="1500" alt="Calendar dry run from 9 AM to a first available 2:30 PM for a 45-minute meeting with five hours of notice, Chicago time"></a>
+At Salesforce, I support business requirements, CRM investigation with SOQL and Excel, user acceptance testing and AI-assisted sales operations. I’m pursuing MIS at University of Illinois Springfield after studying at College of DuPage, where I also participated in [Argonne’s Intro to HPC bootcamp](https://intro-hpc-bootcamp.alcf.anl.gov/program/people/ishani-talukder).
 
-I built a Python scheduling proof of concept that explains how notice, lunch, and calendar conflicts affect a recommendation. The portfolio runs the original rules on demand in a browser worker. In the pictured synthetic run, a 45-minute meeting with five hours of notice returns 2:30 PM Chicago time. The browser matched all 18 reference decision traces.
+<details>
+<summary>Credentials</summary>
 
-[Run the scheduling demo](https://arni1596.github.io/projects/calendar/) · [Original dry-run capture](assets/calendar-dry-run.png) · [Python rules](https://github.com/arni1596/agent-calendar-orchestration-poc/blob/main/src/orchestration/rules.py)
+Certified ScrumMaster (Scrum Alliance) · Microsoft Office Specialist in Excel (Associate) and Access (Expert) · Google Project Management Career Certificate · Salesforce Agentblazer Champion
 
-## Analytics projects
-
-I chose the business questions and the evidence each project should show. I used AI tools to help build, test, and document the analyses.
-
-**[Revenue & Customer Intelligence](https://github.com/arni1596/revenue-customer-intelligence)**
-
-How much do duplicate-looking lines change reported sales? I reconstructed the Online Retail II analysis in PostgreSQL and Excel. The scoped net value is £19.45 million. Collapsing exact matches lowered it by £431,716.87. The report keeps both treatments visible and explains the source limits.
-
-**[GTM Intelligence & Funnel Diagnostics](https://github.com/arni1596/gtm-intelligence-funnel-diagnostics)**
-
-Where would I look first when a team has less capacity than its queue needs? The replay uses 12,000 synthetic leads, not a Salesforce measurement. At 25% capacity, 1,195 leads stay open, and five sellers hold 57.1% of that backlog. The scenarios and SLA rules are in SQL.
-
-**[AI Quality & Operational Reliability](https://github.com/arni1596/ai-quality-operational-reliability)**
-
-What happens when policy misses are tracked across batches? On synthetic messages, recall falls from 71.4% in holdout to 50% in monitoring. Both miss the 85% rollout gate. The repository includes the labeled cases, error analysis, and regression tests.
-
-## Education and experience
-
-- **College of DuPage** · Associate in Arts studies. I also participated in [Argonne’s Intro to HPC bootcamp](https://intro-hpc-bootcamp.alcf.anl.gov/program/people/ishani-talukder).
-- **August 2026 · Salesforce** · Joined as a Business Analysis Intern.
-- University of Illinois Springfield’s B.S. in Management Information Systems program
-
-**Credentials** · Certified ScrumMaster (Scrum Alliance), Microsoft Office Specialist in Excel (Associate) and Access (Expert), Google Project Management Career Certificate, and Salesforce Agentblazer Champion.
+</details>
