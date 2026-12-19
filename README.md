@@ -14,7 +14,7 @@ I’m drawn to the moment when something complicated starts to make sense. Somet
 
 **[Revenue & Customer Intelligence](https://github.com/arni1596/revenue-customer-intelligence)** · I chose to measure how exact-match rows in UCI Online Retail II affect net transaction value. PostgreSQL and Excel reconcile a £431,716.87 difference between treatments.
 
-**[GTM Intelligence & Funnel Diagnostics](https://github.com/arni1596/gtm-intelligence-funnel-diagnostics)** · I scoped a scenario for diagnosing a lead queue under a 25% capacity cut. A PostgreSQL replay of synthetic leads put 57.1% of the FIFO backlog with five sellers.
+**[GTM Intelligence & Funnel Diagnostics](https://github.com/arni1596/gtm-intelligence-funnel-diagnostics)** · I scoped a scenario for diagnosing a lead queue with 25% of normal seller capacity. A PostgreSQL replay of synthetic leads put 57.1% of the FIFO backlog with five sellers.
 
 **[AI Quality & Operational Reliability](https://github.com/arni1596/ai-quality-operational-reliability)** · I scoped a release check against labeled synthetic messages and documented policies. Recall fell to 50% on a shifted batch.
 
