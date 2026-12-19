@@ -6,7 +6,23 @@ I’m drawn to the moment when something complicated starts to make sense. Somet
 
 [Portfolio ↗](https://arni1596.github.io/) &nbsp; · &nbsp; [LinkedIn ↗](https://www.linkedin.com/in/ishani-talukder-3b555a207/)
 
-## Selected work
+## Business and analytics
+
+**[Bellhaven CRM Reconciliation](https://github.com/arni1596/bellhaven-crm-reconciliation)** · When ownership changes, merging the wrong accounts can move billing or receivables to the wrong record. I reviewed and approved 25 reconciliation decisions.
+
+**[Quote-to-Invoice Exception Intelligence](https://github.com/arni1596/quote-to-invoice-exception-intelligence)** · I scoped a PostgreSQL and Excel simulation to trace mismatches from quotes to invoices. The 13 fictional orders yielded five confirmed exceptions and five review signals. [Open the review](https://arni1596.github.io/projects/q2i-review/).
+
+**[Revenue & Customer Intelligence](https://github.com/arni1596/revenue-customer-intelligence)** · I chose to measure how exact-match rows in UCI Online Retail II affect net transaction value. PostgreSQL and Excel reconcile a £431,716.87 difference between treatments.
+
+**[GTM Intelligence & Funnel Diagnostics](https://github.com/arni1596/gtm-intelligence-funnel-diagnostics)** · I scoped a scenario for diagnosing a lead queue under a 25% capacity cut. A PostgreSQL replay of synthetic leads put 57.1% of the FIFO backlog with five sellers.
+
+**[AI Quality & Operational Reliability](https://github.com/arni1596/ai-quality-operational-reliability)** · I scoped a release check against labeled synthetic messages and documented policies. Recall fell to 50% on a shifted batch.
+
+**[Operational Risk Intelligence](https://github.com/arni1596/operational-risk-intelligence)** · I chose to separate workflow urgency from release readiness. In the synthetic replay, missing owner assessments and stale evidence block readiness.
+
+I used AI assistance for implementation, testing and documentation. I scoped the business questions, specified evidence and reviewed decisions.
+
+## Creative and technical work
 
 <a href="https://arni1596.github.io/projects/bellhaven/"><img src="assets/studio-bellhaven.jpg" width="49%" alt="Bellhaven — CRM data integrity: 25 approved sandbox operations, with preserve, reject and review decisions"></a> <a href="https://arni1596.github.io/projects/between-worlds/"><img src="assets/studio-worlds.jpg" width="49%" alt="Between Worlds — interactive digital art, a moonlit simulated ocean beneath the stars"></a>
 
@@ -33,9 +49,6 @@ I’m drawn to the moment when something complicated starts to make sense. Somet
 - **PARALLAX:** I worked on scientific validation and release integration for Team DIBZ. The M101 image is channel 102, SPHEREx Team / NASA–IPAC IRSA. [Release attribution](https://github.com/arni1596/DIBZ-PARALLAX-2026/blob/release/rc2-collaboration/release/ATTRIBUTION.md).
 - **Agent Calendar:** Mock calendar, explicit scheduling rules, conflict filtering, dry-run previews and traceable recommendations. In a synthetic run, a 45-minute meeting with five hours of notice returned 2:30 PM Chicago time. Browser results matched all 18 reference decision traces. [Python rules](https://github.com/arni1596/agent-calendar-orchestration-poc/blob/main/src/orchestration/rules.py)
 - **Ishani OS:** Recoverable deletion, decision and task tracking; a separate Python CLI for Markdown project checkpoints. [Flask source](https://github.com/arni1596/ishani-os).
-- **[Revenue & Customer Intelligence](https://github.com/arni1596/revenue-customer-intelligence):** Online Retail II analysis in PostgreSQL and Excel. Scoped net value £19.45 million; collapsing exact matches lowered it by £431,716.87. Both treatments and limits are documented.
-- **[GTM Intelligence & Funnel Diagnostics](https://github.com/arni1596/gtm-intelligence-funnel-diagnostics):** 12,000 synthetic leads; at 25% capacity, 1,195 remained open, with five sellers holding 57.1% of the backlog.
-- **[AI Quality & Operational Reliability](https://github.com/arni1596/ai-quality-operational-reliability):** Synthetic holdout recall of 71.4% fell to 50% under monitoring; both missed the 85% rollout gate.
 
 These are independent projects, simulations or demonstrations, not Salesforce production systems. I used AI tools to help build, test and document analyses.
 
@@ -43,7 +56,7 @@ These are independent projects, simulations or demonstrations, not Salesforce pr
 
 ## About
 
-At Salesforce, I support business requirements, CRM investigation with SOQL and Excel, user acceptance testing and AI-assisted sales operations. I’m pursuing MIS at University of Illinois Springfield after studying at College of DuPage, where I also participated in [Argonne’s Intro to HPC bootcamp](https://intro-hpc-bootcamp.alcf.anl.gov/program/people/ishani-talukder).
+At Salesforce, I support business requirements, CRM investigation with SOQL and Excel, user acceptance testing and AI-assisted sales operations. I was admitted to the University of Illinois Springfield’s MIS program for Spring 2027 after studying at College of DuPage, where I also participated in [Argonne’s Intro to HPC bootcamp](https://intro-hpc-bootcamp.alcf.anl.gov/program/people/ishani-talukder).
 
 <details>
 <summary>Credentials</summary>
