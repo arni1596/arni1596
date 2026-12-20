@@ -54,11 +54,15 @@ These are independent projects, simulations or demonstrations, not Salesforce pr
 
 </details>
 
+## Conference work
+
+**[When a Calendar Says Yes, Should the System?](https://mwsug.org/2026/papers)** — MWSUG 2026, e-poster EP-111. A Python prototype for policy-based scheduling. [Project](https://arni1596.github.io/projects/calendar/).
+
 ## About
 
 I work with the Seller Intelligence and Field Strategy team at Salesforce. My role involves working with business and engineering teams to improve internal sales processes and test new functionality.
 
-I completed my associate degree at College of DuPage and will continue my education in Management Information Systems at the University of Illinois Springfield. I also participated in [Argonne’s introductory HPC bootcamp](https://intro-hpc-bootcamp.alcf.anl.gov/program/people/ishani-talukder).
+I study Management Information Systems at the University of Illinois Springfield and completed my associate degree at College of DuPage. I also participated in [Argonne’s introductory HPC bootcamp](https://intro-hpc-bootcamp.alcf.anl.gov/program/people/ishani-talukder).
 
 <details>
 <summary>Certifications</summary>
