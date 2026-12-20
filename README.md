@@ -1,8 +1,8 @@
 # <img src="assets/studio-nameplate.jpg" width="100%" alt="Ishani Talukder">
 
-**Business analysis at Salesforce · Management information systems · Creative technology**
+**Business Analysis Intern at Salesforce**
 
-I’m drawn to the moment when something complicated starts to make sense. Sometimes that means tracing a discrepancy in CRM records; sometimes it means figuring out how light moves across a simulated ocean.
+I'm interested in business systems and software development. This is where I share the projects I work on outside of Salesforce.
 
 [Portfolio ↗](https://arni1596.github.io/) &nbsp; · &nbsp; [LinkedIn ↗](https://www.linkedin.com/in/ishani-talukder-3b555a207/)
 
@@ -56,10 +56,12 @@ These are independent projects, simulations or demonstrations, not Salesforce pr
 
 ## About
 
-At Salesforce, I support business requirements, CRM investigation with SOQL and Excel, user acceptance testing and AI-assisted sales operations. I was admitted to the University of Illinois Springfield’s MIS program for Spring 2027 after studying at College of DuPage, where I also participated in [Argonne’s Intro to HPC bootcamp](https://intro-hpc-bootcamp.alcf.anl.gov/program/people/ishani-talukder).
+I work with the Seller Intelligence and Field Strategy team at Salesforce. My role involves working with business and engineering teams to improve internal sales processes and test new functionality.
+
+I completed my associate degree at College of DuPage and will continue my education in Management Information Systems at the University of Illinois Springfield. I also participated in [Argonne’s introductory HPC bootcamp](https://intro-hpc-bootcamp.alcf.anl.gov/program/people/ishani-talukder).
 
 <details>
-<summary>Credentials</summary>
+<summary>Certifications</summary>
 
 Certified ScrumMaster (Scrum Alliance) · Microsoft Office Specialist in Excel (Associate) and Access (Expert) · Google Project Management Career Certificate · Salesforce Agentblazer Champion
 
