@@ -2,9 +2,21 @@
 
 **Business Analysis Intern at Salesforce**
 
-I'm interested in business systems and software development. This is where I share the projects I work on outside of Salesforce.
+Management Information Systems student at the University of Illinois Springfield.
 
-[Portfolio ↗](https://arni1596.github.io/) &nbsp; · &nbsp; [LinkedIn ↗](https://www.linkedin.com/in/ishani-talukder-3b555a207/)
+[Portfolio](https://arni1596.github.io/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/ishani-talukder-3b555a207/)
+
+## Experience
+
+**Salesforce — Business Analysis Intern**  
+Seller Intelligence and Field Strategy
+
+I work with business and engineering teams to improve internal sales processes and test new functionality.
+
+## Education
+
+**University of Illinois Springfield** — Management Information Systems  
+**College of DuPage** — Associate degree
 
 ## Business and analytics
 
@@ -56,17 +68,15 @@ These are independent projects, simulations or demonstrations, not Salesforce pr
 
 ## Conference work
 
-**[When a Calendar Says Yes, Should the System?](https://mwsug.org/2026/papers)** — MWSUG 2026, e-poster EP-111. A Python prototype for policy-based scheduling. [Project](https://arni1596.github.io/projects/calendar/).
+**[When a Calendar Says Yes, Should the System?](https://mwsug.org/2026/papers)** — MWSUG 2026, e-poster EP-111. [View the scheduling project](https://arni1596.github.io/projects/calendar/).
 
-## About
+**[Argonne's introductory HPC bootcamp](https://intro-hpc-bootcamp.alcf.anl.gov/program/people/ishani-talukder)** — Participant profile.
 
-I work with the Seller Intelligence and Field Strategy team at Salesforce. My role involves working with business and engineering teams to improve internal sales processes and test new functionality.
+## Certifications
 
-I study Management Information Systems at the University of Illinois Springfield and completed my associate degree at College of DuPage. I also participated in [Argonne’s introductory HPC bootcamp](https://intro-hpc-bootcamp.alcf.anl.gov/program/people/ishani-talukder).
+- Certified ScrumMaster (Scrum Alliance)
+- Microsoft Office Specialist: Excel Associate and Access Expert
+- Google Project Management Career Certificate
+- Salesforce Agentblazer Champion
 
-<details>
-<summary>Certifications</summary>
-
-Certified ScrumMaster (Scrum Alliance) · Microsoft Office Specialist in Excel (Associate) and Access (Expert) · Google Project Management Career Certificate · Salesforce Agentblazer Champion
-
-</details>
+[View my certifications on LinkedIn](https://www.linkedin.com/in/ishani-talukder-3b555a207/details/certifications/)
