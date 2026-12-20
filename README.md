@@ -17,7 +17,7 @@
   </tr>
 </table>
 
-**[Billing reconciliation](https://arni1596.github.io/projects/q2i-review/)** — PostgreSQL investigation of quote-to-invoice discrepancies across 13 fictional orders.
+**[Billing reconciliation](https://arni1596.github.io/projects/billing-reconciliation/)** — Break a fictional billing dataset, inspect discrepancies and follow the audit trace. [Source](https://github.com/arni1596/quote-to-invoice-exception-intelligence)
 
 Python · SQL · TypeScript · React · Salesforce
 
