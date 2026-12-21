@@ -44,7 +44,7 @@ I used AI assistance for implementation, testing and documentation. I scoped the
 
 **[Between Worlds](https://arni1596.github.io/projects/between-worlds/)** · Six browser environments exploring the behavior of light, water and space. [Enter the exhibition](https://arni1596.github.io/exhibition/)
 
-**[PARALLAX](https://arni1596.github.io/projects/parallax/)** · Scientific observation with safeguards against unsupported wavelength or alignment comparisons. [Validation tests](https://github.com/arni1596/DIBZ-PARALLAX-2026/blob/release/rc2-collaboration/tests/investigation.test.mjs)
+**[PARALLAX](https://arni1596.github.io/projects/parallax/)** · Scientific observation with checks against unsupported wavelength or alignment comparisons. [Validation tests](https://github.com/arni1596/DIBZ-PARALLAX-2026/blob/release/rc2-collaboration/tests/investigation.test.mjs)
 
 **[Risk & Readiness](https://github.com/arni1596/operational-risk-intelligence)** · Synthetic operational signals, sensitivity analysis and deterministic decision traces.
 
