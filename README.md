@@ -1,6 +1,6 @@
 # Ishani Talukder
 
-I’m a Business Analysis Intern at Salesforce. I help clarify requirements, investigate CRM data and turn proposed changes into something teams can test. I study management information systems at the University of Illinois Springfield.
+I’m a Business Analysis Intern at Salesforce. I help clarify requirements, investigate CRM data and turn proposed changes into something teams can test. I was admitted to the University of Illinois Springfield for management information systems in Spring 2027.
 
 [Portfolio](https://arni1596.github.io/) · [Résumé](https://arni1596.github.io/assets/resume.html) · [LinkedIn](https://www.linkedin.com/in/ishani-talukder-3b555a207/)
 
